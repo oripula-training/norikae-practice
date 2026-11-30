@@ -346,7 +346,7 @@ var ANS_DATA = [
         ],
         "net": {
           "plan": "SB光 1ギガ（戸建て）",
-          "fee": "5,720円＋550円＝6,270円",
+          "fee": "6,050円＋550円＝6,600円（2026/12/1以降の新規・改定適用後）",
           "how": "解約新規",
           "saku": "KD30▲33,000円＋あんしん乗り換え最大10万円で違約金・残債20,625円を補填｜SoftBank 光工事費：派遣47,520円／無派遣5,280円（割引条件あり）"
         },
@@ -433,7 +433,7 @@ var ANS_DATA = [
         ],
         "net": {
           "plan": "SB光 1ギガ（マンション）",
-          "fee": "4,180円＋550円＝4,730円",
+          "fee": "4,510円＋550円＝5,060円（2026/12/1以降の新規・改定適用後）",
           "how": "事業者変更（事変）",
           "saku": "KD30▲33,000円"
         },
@@ -503,7 +503,7 @@ var ANS_DATA = [
         ],
         "net": {
           "plan": "SB光 戸建て1ギガ＋J:COM TV継続",
-          "fee": "SB光6,270円＋J:COM TV6,074円＋HDD880円＝13,224円",
+          "fee": "SB光6,600円＋J:COM TV6,074円＋HDD880円＝13,554円（2026/12/1以降の新規・改定適用後）",
           "how": "解約新規",
           "saku": "KD30▲33,000円｜SoftBank 光工事費：派遣47,520円／無派遣5,280円（割引条件あり）"
         },
@@ -1058,6 +1058,7 @@ function buildSidebar(){
     + '<div class="saku" style="border-left:3px solid var(--ym)"><b style="color:var(--ym)">Y!mobile SIM単体施策</b><br><b>MNP：20,000pt or ▲22,000円</b>（データ増量OP必須）<br>同一名義の2回線目以降も20,000pt適用可<br>─<br><b>新規 U18（使用者登録）：15,000pt</b><br>1名義につき1適用・2回線目以降は異名義登録必須<br>─<br><b>新規 O19：10,000pt or ▲11,000円</b><br>クレジットカード必須・同日MNP同名義は不可（異名義可）<br>─<br><b>おうち割施策（シンプル3 M/L）：▲16,500円値引き or PayPay15,000pt付与</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内</div>'
     + '<div class="saku" style="border-left:3px solid var(--sb)"><b style="color:var(--sb)">SoftBank SIM単体施策</b><br><b>MNP/UPG（テイガク/ペイトク2）：10,000pt or ▲11,000円</b><br>─<br><b>おうち割施策（ペイトク2/テイガク無制限）：▲16,500円値引き or 15,000pt</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内<br>同日MNP同名義は不可（異名義可）</div>'
     + '<div class="saku"><b>固定回線施策（共通）</b><br>SoftBank Air：<b>▲60,500円</b><br>SB光 KD20：▲22,000円 / KD30：▲33,000円</div>'
+    + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>SoftBank 光＋ 1ギガ月額（2026年12月改定後）</b><br>マンション基本料金：<b>4,510円</b>＋おうち割指定OP550円＝<b>5,060円</b><br>戸建て基本料金：<b>6,050円</b>＋指定OP550円＝<b>6,600円</b><br>既存の自動更新契約は契約満了月によって改定開始時期が異なります。10ギガはこの基本料金改定の対象外。<br><a href="https://www.softbank.jp/internet/special/information2026/" target="_blank" rel="noopener noreferrer">公式案内・適用時期</a></div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>🛠 SoftBank 光 工事費（2026/6/1申込分〜）</b><br><b>派遣工事あり：47,520円</b>（1,980円×24回）／<b>無派遣工事：5,280円</b>。転用・事業者変更で工事不要なら0円（10ギガ等は別判定）。<br>工事費割引の適用条件を満たすと、基本料金から<b>派遣1,980円×24ヵ月／無派遣1,320円×4ヵ月</b>割引（原則、課金開始7ヵ月目から）。土日・夜間工事割増や途中解約時の残債に注意。<br><a href="https://www.softbank.jp/internet/sbhikari/price/" target="_blank" rel="noopener noreferrer">公式工事費</a>／<a href="https://www.softbank.jp/internet/campaigns/list/sbhikari-koujihi-2026/" target="_blank" rel="noopener noreferrer">工事費割引条件</a></div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>📡 SoftBank Air 端末代金（2026/7/15申込分〜）</b><br>Airターミナル6：<b>95,040円</b>（旧71,280円）。48回分割は<b>1,980円×48回</b>。月月割は<b>▲1,980円×48ヵ月</b>（課金開始2〜49ヵ月目、基本料金から割引）。途中解約で割引終了・端末残債支払いが続く。<br>2026/12/1からAir基本料金は<b>5,698円/月</b>（キャンペーン適用後の請求額は別）。<br><a href="https://www.softbank.jp/internet/info/service/20260626a/" target="_blank" rel="noopener noreferrer">端末代金の公式案内</a>／<a href="https://www.softbank.jp/internet/air/price/" target="_blank" rel="noopener noreferrer">料金詳細</a></div>'
     + '<div class="saku"><b>おうち割光セット（共通）</b><br>月額セット割は<b>対象プランの各回線に1つずつ</b>適用（家族全回線OK）<br>PayPayは開通月を1か月目として3か月目末日に付与<br>※同日MNP同名義は対象外（異名義は可）<br>※NURO光は固定電話（NURO光でんわ）込みなら対象</div>'
