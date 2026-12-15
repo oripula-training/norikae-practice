@@ -327,8 +327,8 @@ var ANS_DATA = [
         "phones": [
           {
             "plan": "SB ペイトク2（無制限）",
-            "min": "8,228円／基本10,538円",
-            "disc": "おうち割▲1,110円＋PayPayゴールドカード割▲550円＋家族割2回線▲660円",
+            "min": "条件適用時6,028円（1年間）／基本10,538円",
+            "disc": "光セット割▲1,100円＋PayPayカード ゴールド割▲550円＋おうちスマホ割▲2,860円（同一名義等を満たす場合）",
             "saku": "Galaxy S26 1円/月×24（MNP・特典利用料あり）＋おうち割15,000pt or 16,500円値引"
           },
           {
@@ -339,8 +339,8 @@ var ANS_DATA = [
           },
           {
             "plan": "SB ペイトク2（無制限）",
-            "min": "8,228円／基本10,538円",
-            "disc": "おうち割▲1,110円＋PayPayゴールドカード割▲550円＋家族割2回線▲660円",
+            "min": "条件適用時6,028円（1年間）／基本10,538円",
+            "disc": "光セット割▲1,100円＋PayPayカード ゴールド割▲550円＋おうちスマホ割▲2,860円（同一名義等を満たす場合）",
             "saku": "iPhone17 1円/月×24（MNP・特典利用料あり）＋おうち割15,000pt or 16,500円値引"
           }
         ],
@@ -362,8 +362,8 @@ var ANS_DATA = [
         "phones": [
           {
             "plan": "YM シンプル3 M（30GB）",
-            "min": "3,608円／基本4,378円",
-            "disc": "PayPayカードゴールド割▲770円（主回線のため家族割なし）",
+            "min": "超！おトク割適用時2,508円（1年間）／基本4,378円",
+            "disc": "PayPayカード ゴールド割▲770円＋超！おトク割▲1,100円（対象条件確認。未適用時はゴールド割のみで3,608円）",
             "saku": "iPhone16e 1円/月×24（MNP・特典利用料なし）。初月故障安心補償880円・データ増量OP必須"
           },
           {
@@ -978,6 +978,22 @@ var CASES = [
   }
 ];
 
+var CAMPAIGN_RULES = {
+  homeSmartphone: 'ペイトク2またはテイガク無制限への乗り換えと、SoftBank 光の新たな契約が条件。事業者変更・新規・解約新規が対象。サービス変更や自社サービス内のWi-Fi変更は対象外。光と携帯は同一契約名義。対象プランは月額2,860円を1年間割引し、14か月目以降の継続はPayPayカード ゴールドの紐づけが必要。',
+  ymValue: '超！おトク割はシンプル3 M/Lの月額から1年間1,100円割引。おうち割 光セット・家族割引サービスとの併用不可。共有の配布資料では月額のでんき割との併用も不可。',
+  ymPoints: 'ポイント特典のおうち割とでんきセットは併用不可。両条件を満たすSIM単体MNP＋おうち割のポイント例は20,000pt＋15,000pt＝35,000pt。でんきセットの10,000ptは加算しない。'
+};
+
+var CAMPAIGN_GRADING = [
+  'NURO光を維持するため、今回のSoftBank 光の新規契約条件は満たさない。Y!mobileでおうち割 光セットを案内する回線に超！おトク割を重ねない。子のSIM単体MNPで両方のポイント条件を満たす場合は35,000pt。',
+  '父子のペイトク2とauひかりからの解約新規は対象候補。光と携帯の契約名義を回線ごとに確認し、条件がそろった回線に月額2,860円を1年間案内する。共有の配布資料ではSoftBankの家族割と併用不可。14か月目以降の継続にはPayPayカード ゴールドの紐づけが必要。母のおうち割 光セットに超！おトク割を重ねない。SIM単体MNPをポイントで受け取る例は35,000pt。',
+  'シンプル3 Mの父は、家族割が付かない主回線のため、対象条件確認後に超！おトク割を提案できる。ゴールド適用時は4,378−770−1,100＝月額2,508円（1年間）。子は家族割と超！おトク割を重ねず、どちらを適用するかを説明する。',
+  'Air新規の扱いは共有の配布資料と今回指定のSoftBank 光条件で記載範囲が異なるため、今回の見積もりにはおうちスマホ割を算入せず、Airの適用条件は確認事項とする。後日Airから光への自社サービス内変更を理由におうちスマホ割を加算しない。',
+  'ドコモ光からの事業者変更はSoftBank 光の対象申込区分。ただし夫婦はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。Y!mobile回線でおうち割 光セットと超！おトク割は併用不可。対象回線で20,000ptと15,000ptを選ぶ例は回線ごとの条件確認後に35,000pt。でんきセット10,000ptは加算しない。',
+  '本人宅のSoftBank 光1G→10Gは自社内変更で、本人の携帯も変更なし。おうちスマホ割は対象外。父母のY!mobile回線でおうち割 光セットを適用する場合は超！おトク割を重ねない。おうち割のポイントとでんきセットのポイントは併用不可。',
+  'J:COMからの解約新規はSoftBank 光の対象申込区分。ただし携帯はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。おうち割 光セットと超！おトク割の併用は不可。端末購入のケースにSIM単体MNPの20,000ptを足さず、でんきセットのポイントもおうち割のポイントに加算しない。'
+];
+
 var QUIZ_PER_CASE = [
   // ケース1｜ドコモ家族3人
   [
@@ -1042,6 +1058,22 @@ var QUIZ_PER_CASE = [
 QUIZ_PER_CASE[1].push({q:'2026年6月1日以降のSoftBank 光新規・派遣工事は47,520円である',a:true,exp:'47,520円（1,980円×24回）。対象キャンペーンで工事費相当額の基本料割引あり。工事費請求そのものが消えるわけではない。'});
 QUIZ_PER_CASE[3].push({q:'2026年7月15日以降に申し込むAirターミナル6の端末代金は95,040円である',a:true,exp:'48回分割で1,980円×48回。月月割1,980円×48ヵ月は基本料から差し引く。途中解約すると月月割が終了し、端末残債は残る。'});
 QUIZ_PER_CASE[6].push({q:'SoftBank 光の新規派遣工事費は、実質無料キャンペーンを使えば必ず初日から請求がなくなる',a:false,exp:'工事費は分割払いも可能だが、キャンペーンは条件達成後に月額基本料金から同額を段階的に割引する方式。解約時には未割引分が残る場合がある。'});
+
+[
+  {q:'子のSIM単体MNPで20,000ptとおうち割15,000ptが付く場合、でんきセット10,000ptを足して45,000ptになる', a:false, exp:CAMPAIGN_RULES.ymPoints},
+  {q:'父子のうち光と携帯の名義が同じ回線は、ペイトク2への乗り換えとauひかりからの解約新規で、おうちスマホ割の対象候補になる', a:true, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'子のシンプル3 Mに、家族割引サービスと超！おトク割を両方適用できる', a:false, exp:CAMPAIGN_RULES.ymValue},
+  {q:'後日SoftBank AirからSoftBank 光へ自社サービス内で切り替えれば、それを理由におうちスマホ割を追加できる', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'ドコモ光からSoftBank 光へ事業者変更しても、夫婦の携帯がY!mobileならSoftBankのおうちスマホ割は付かない', a:true, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'本人宅のSoftBank 光を1Gから10Gへ変更すれば、携帯プランの変更なしでもおうちスマホ割が付く', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'父のシンプル3 Mに、おうち割 光セットと超！おトク割を両方適用できる', a:false, exp:CAMPAIGN_RULES.ymValue}
+].forEach(function(question, i){ QUIZ_PER_CASE[i].push(question); });
+
+QUIZ_PER_CASE[1].push(
+  {q:'おうちスマホ割は、PayPayカード ゴールドを紐づけなくても14か月目以降に継続する', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'光と携帯が別名義でも、同居家族であればおうちスマホ割の同一名義条件を満たす', a:false, exp:CAMPAIGN_RULES.homeSmartphone}
+);
+QUIZ_PER_CASE[4].push({q:'SIM単体MNPで20,000ptとおうち割15,000ptの双方の条件を満たす場合、でんきセット分を除いた合計は35,000ptの例になる', a:true, exp:CAMPAIGN_RULES.ymPoints});
 var curQuiz = [];
 
 /* ============ サイドバー ============ */
@@ -1057,6 +1089,8 @@ function buildSidebar(){
     + '<div class="saku" style="border-left:3px solid var(--sb)"><b style="color:var(--sb)">SoftBank 端末ラインナップ</b><br>iPhone 17 Pro 256GB：1円/月×12（13〜24回目6,050円/月）（MNP/UPG）<br>iPhone 17 256GB：1円×24（MNP/新規）<br>iPhone 17 256GB：410円/月×24（番号移行）<br>iPhone 17e 128GB：1円×24（MNP/UPG/新規）<br>iPhone 16 128GB：1円/月×24（MNP/UPG/新規）<br>iPhone 16e 128GB：1円/月×24（MNP/UPG/新規・特典利用料なし）<br>Galaxy S26 256GB：1円×24（MNP/UPG/新規）<br>Galaxy S26 Ultra 256GB：810円/月×24（MNP/UPG/新規）<br>Pixel 9 128GB：1円/月×12（MNP/UPG）<br>Pixel 10 128GB：1円/月×12（MNP）<br>Pixel 10a 128GB：1円/月×24（MNP/UPG/新規）<br>Pixel 9a 128GB：1円×24（MNP/UPG/新規・特典利用料なし）<br>Xperia 1Ⅷ 256GB：3,793円/月×12（MNP）<br>Xperia 10Ⅷ 128GB：410円/月×24（MNP）</div>'
     + '<div class="saku" style="border-left:3px solid var(--ym)"><b style="color:var(--ym)">Y!mobile SIM単体施策</b><br><b>MNP：20,000pt or ▲22,000円</b>（データ増量OP必須）<br>同一名義の2回線目以降も20,000pt適用可<br>─<br><b>新規 U18（使用者登録）：15,000pt</b><br>1名義につき1適用・2回線目以降は異名義登録必須<br>─<br><b>新規 O19：10,000pt or ▲11,000円</b><br>クレジットカード必須・同日MNP同名義は不可（異名義可）<br>─<br><b>おうち割施策（シンプル3 M/L）：▲16,500円値引き or PayPay15,000pt付与</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内</div>'
     + '<div class="saku" style="border-left:3px solid var(--sb)"><b style="color:var(--sb)">SoftBank SIM単体施策</b><br><b>MNP/UPG（テイガク/ペイトク2）：10,000pt or ▲11,000円</b><br>─<br><b>おうち割施策（ペイトク2/テイガク無制限）：▲16,500円値引き or 15,000pt</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内<br>同日MNP同名義は不可（異名義可）</div>'
+    + '<div class="saku" style="border-left:3px solid var(--sb)"><b>SoftBank おうちスマホ割</b><br>' + esc(CAMPAIGN_RULES.homeSmartphone) + '</div>'
+    + '<div class="saku" style="border-left:3px solid var(--ym)"><b>Y!mobile 超！おトク割（月額）</b><br>' + esc(CAMPAIGN_RULES.ymValue) + '<br><b>おうち割・でんきセット（ポイント特典）</b><br>' + esc(CAMPAIGN_RULES.ymPoints) + '</div>'
     + '<div class="saku"><b>固定回線施策（共通）</b><br>SoftBank Air：<b>▲60,500円</b><br>SB光 KD20：▲22,000円 / KD30：▲33,000円</div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>SoftBank 光＋ 1ギガ月額（2026年12月改定後）</b><br>マンション基本料金：<b>4,510円</b>＋おうち割指定OP550円＝<b>5,060円</b><br>戸建て基本料金：<b>6,050円</b>＋指定OP550円＝<b>6,600円</b><br>既存の自動更新契約は契約満了月によって改定開始時期が異なります。10ギガはこの基本料金改定の対象外。<br><a href="https://www.softbank.jp/internet/special/information2026/" target="_blank" rel="noopener noreferrer">公式案内・適用時期</a></div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>🛠 SoftBank 光 工事費（2026/6/1申込分〜）</b><br><b>派遣工事あり：47,520円</b>（1,980円×24回）／<b>無派遣工事：5,280円</b>。転用・事業者変更で工事不要なら0円（10ギガ等は別判定）。<br>工事費割引の適用条件を満たすと、基本料金から<b>派遣1,980円×24ヵ月／無派遣1,320円×4ヵ月</b>割引（原則、課金開始7ヵ月目から）。土日・夜間工事割増や途中解約時の残債に注意。<br><a href="https://www.softbank.jp/internet/sbhikari/price/" target="_blank" rel="noopener noreferrer">公式工事費</a>／<a href="https://www.softbank.jp/internet/campaigns/list/sbhikari-koujihi-2026/" target="_blank" rel="noopener noreferrer">工事費割引条件</a></div>'
@@ -1410,7 +1444,7 @@ var coachCase=0, coachHistory=[], coachStage=0, coachBusy=false, coachTopic='pla
 var coachRecognition=null, coachListening=false, coachFinalTranscript='', coachTraineeAnswer=null;
 var COACH_TOPICS=[
  {id:'plan',label:'📱 着地・GB',stage:0,q:'各回線の着地キャリア・プラン・GB数・料金を説明してください。'},
- {id:'campaign',label:'💰 施策・CB',stage:1,q:'適用する施策、CB金額、還元方法を説明してください。PayPayポイント・家電値引き・量販ポイントの組み合わせまで答えてください。'},
+ {id:'campaign',label:'💰 施策・CB',stage:1,q:'適用する施策、CB金額、還元方法を説明してください。PayPayポイント・家電値引き・量販ポイントの組み合わせまで答えてください。月額割引とポイント特典を分け、併用できるかも説明してください。'},
  {id:'sim',label:'📲 SIM乗り換え',stage:2,q:'このケースのお客様に、MNP・SIM単体・端末持ち込みの可否や注意点を説明してください。'},
  {id:'return',label:'🔄 返却プログラム',stage:3,q:'対象端末について、2年返却または1年返却の仕組み・残債・返却タイミング・特典利用料を説明してください。'},
  {id:'net',label:'🛜 光・Air',stage:4,q:'光回線またはSoftBank Airをどう提案しますか？変更方法、工事、補填、おうち割条件まで説明してください。'},
@@ -1420,8 +1454,10 @@ var COACH_TOPICS=[
 ];
 
 function getCoachCaseContext(i){
- var c=getCaseData(i), a=getAnsPatterns(i);
- return {brand:'softbank-ymobile',caseIndex:i+1,title:c.title,phones:c.phones,net:c.net,net2:c.net2||null,special:c.special,area:c.area,answerPatterns:a};
+ var c=getCaseData(i), a=getAnsPatterns(i).map(function(pattern){
+   return Object.assign({}, pattern, {points:(pattern.points || '') + '\n施策の採点基準：' + CAMPAIGN_GRADING[i]});
+ });
+ return {brand:'softbank-ymobile',caseIndex:i+1,title:c.title,phones:c.phones,net:c.net,net2:c.net2||null,special:c.special,area:c.area,answerPatterns:a,campaignGrading:CAMPAIGN_GRADING[i],campaignRules:CAMPAIGN_RULES};
 }
 function coachCaseHTML(i){
  var c=getCaseData(i), html='<div class="coach-case-title">'+esc(c.title)+'</div><div style="font-size:11px;color:var(--ink3);margin-bottom:10px">顧客設定は本番同様、最初から確認できます。</div><div class="coach-case-grid">';
@@ -1444,7 +1480,7 @@ function startCoach(){coachHistory=[];coachStage=0;coachTopic='plan';document.ge
 function changeCoachCase(){coachCase=parseInt(document.getElementById('coachCaseSelect').value,10);startCoach();}
 function randomCoachCase(){coachCase=Math.floor(Math.random()*CASES.length);document.getElementById('coachCaseSelect').value=String(coachCase);startCoach();}
 function coachHint(){var t=getCoachTopic();coachAdd('ai','練習ヒント：模範解答を先に言わず、まず「'+t.label+'」で必須になる金額・条件・お客様への説明漏れがないか整理してください。');}
-function localCoachReply(text){var p=getAnsPatterns(coachCase)[0];if(/答え|正解|模範/.test(text))return '模範解答：\n'+p.title+'\n'+p.reason+'\n\n判断ポイント：\n'+p.points;return '回答を受け取りました。AI接続が使えないため簡易モードです。\n判断ポイント：\n'+p.points;}
+function localCoachReply(text){var p=getAnsPatterns(coachCase)[0];if(/答え|正解|模範/.test(text))return '模範解答：\n'+p.title+'\n'+p.reason+'\n\n判断ポイント：\n'+p.points+'\n\n施策の採点基準：\n'+CAMPAIGN_GRADING[coachCase];return '回答を受け取りました。AI接続が使えないため簡易モードです。\n判断ポイント：\n'+p.points+'\n\n施策の採点基準：\n'+CAMPAIGN_GRADING[coachCase];}
 async function sendCoach(){if(coachBusy)return;var input=document.getElementById('coachInput'),tx=(input.value||'').trim();if(!tx)return;input.value='';coachAdd('user',tx);coachHistory.push({role:'user',content:tx,topic:coachTopic});coachBusy=true;document.getElementById('coachSend').disabled=true;document.getElementById('coachStatus').textContent='AIが確認中…';try{var reply='';if(COACH_API_URL){var resp=await fetch(COACH_API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:'softbank-ymobile',caseContext:getCoachCaseContext(coachCase),history:coachHistory.slice(-24),stage:coachStage,traineeAnswer:coachTraineeAnswer,topic:coachTopic,topicLabel:getCoachTopic().label,mode:'exam-check'})});if(!resp.ok)throw new Error('API '+resp.status);var data=await resp.json();reply=data.reply||'';}if(!reply)reply=localCoachReply(tx);coachHistory.push({role:'assistant',content:reply,topic:coachTopic});coachAdd('ai',reply);}catch(e){coachAdd('ai',localCoachReply(tx)+'\n\n※AI接続に失敗したため簡易モードです。');}finally{coachBusy=false;document.getElementById('coachSend').disabled=false;document.getElementById('coachStatus').textContent=COACH_API_URL?'AI接続':'ローカル講師モード';input.focus();}}
 function sendCoachVoice(){if(coachListening&&coachRecognition)coachRecognition.stop();setTimeout(function(){sendCoach();},coachListening?250:0);}
 function coachKeydown(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendCoach();}}
@@ -1480,6 +1516,7 @@ function renderAnswerHTML(i){
       html += '<div class="point"><b>このケースの判断ポイント</b><br>'+pat.points.split('\n').join('<br>')+'</div>';
     }
   });
+  html += '<div class="point"><b>施策の採点基準</b><br>' + esc(CAMPAIGN_GRADING[i]) + '</div>';
   return html;
 }
 
