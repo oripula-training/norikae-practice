@@ -397,8 +397,8 @@ var ANS_DATA = [
         "phones": [
           {
             "plan": "SB ペイトク2（無制限）",
-            "min": "8,888円／基本10,538円",
-            "disc": "おうち割光セット▲1,100円＋PayPayカード割▲550円",
+            "min": "おうちスマホ割適用時6,028円（翌月から12か月間）／未適用時8,888円／基本10,538円",
+            "disc": "おうち割 光セット▲1,100円＋PayPayカード ゴールド割▲550円。Air新規購入等の条件成立時はおうちスマホ割▲2,860円を追加",
             "saku": "SB SIMのみ10,000pt or 11,000円値引＋おうち割15,000pt or 16,500円値引"
           }
         ],
@@ -979,19 +979,19 @@ var CASES = [
 ];
 
 var CAMPAIGN_RULES = {
-  homeSmartphone: 'ペイトク2またはテイガク無制限への乗り換えと、SoftBank 光の新たな契約が条件。事業者変更・新規・解約新規が対象。サービス変更や自社サービス内のWi-Fi変更は対象外。光と携帯は同一契約名義。対象プランは月額2,860円を1年間割引し、14か月目以降の継続はPayPayカード ゴールドの紐づけが必要。案内順序は、携帯プラン → 光の申込区分 → 光と携帯の契約名義を確認し、適用可否を伝える。',
-  ymValue: '超！おトク割はシンプル3 M/Lの月額から1年間1,100円割引。おうち割 光セット・家族割引サービスとの併用不可。共有の配布資料では月額のでんき割との併用も不可。おうち割 光セット・家族割引サービスの適用状況を確認してから案内する。',
-  ymPoints: 'SIM単体乗り換え＋光＋でんきの組み合わせ。今回の施策の例は、SIM単体MNP 20,000pt＋おうち割 15,000pt＝35,000pt（それぞれの適用条件を満たす場合）。ポイント特典のおうち割とでんきセットは併用不可のため、でんきセットの10,000ptは加算しない。'
+  homeSmartphone: "携帯プラン → 固定回線のサービス・申込区分 → 固定と携帯の契約名義 → 既存・解約歴 → 申込期限の順に確認する。ペイトク2・テイガク無制限は新規申込・契約中とも対象候補。対象固定回線はSoftBank 光＋またはSoftBank Airの新規申込。Air端末のレンタル・持ち込みは対象外。固定と携帯は同一の個人名義。同住所・同姓の別のソフトバンク固定回線契約、または固定申込月を含む過去3か月以内の同住所・同姓での解約がある場合、携帯回線に適用歴がある場合は対象外。固定申込月の翌月末までにおうち割 光セットとおうちスマホ割を申し込む。申込完了翌月から12か月間は月額2,860円引き。翌月を1か月目と数えた13か月目以降は、月末時点で携帯料金の支払いにPayPayカード ゴールドを設定していれば月額1,210円引き。適用中は新みんな家族割の割引は付かない（回線数には算入）。",
+  ymValue: "シンプル3 M/Lの対象申込を確認し、おうち割 光セット（A）・同申込特典・家族割引サービス・おうち割 でんきセット（E）の適用状況を確認して案内する。加入翌月から12か月間、月額1,100円引き。上記の併用不可施策が優先され、超！おトク割が付かない月も12か月に含む。",
+  ymPoints: "ORIPULAの店頭施策例。SIM単体乗り換え＋光＋でんきの今回の例は20,000pt＋15,000pt＝35,000pt。でんきセット10,000ptは加算しない。旧施策の例は45,000pt。対象店舗・申込日・プラン・使用者・還元方法・併用可否を当日の店舗施策表で照合し、父母など複数回線の付与は回線ごとに確認する。"
 };
 
 var CAMPAIGN_GRADING = [
   'NURO光を維持するため、今回のSoftBank 光の新規契約条件は満たさない。Y!mobileでおうち割 光セットを案内する回線に超！おトク割を重ねない。子のSIM単体MNPで両方のポイント条件を満たす場合は35,000pt。',
-  '父子それぞれ、携帯プラン（ペイトク2）→ 光の申込区分（auひかりからの解約新規）→ 光と携帯の契約名義の順に確認してから適用可否を案内する。光セット割・ゴールド割の適用を前提に、同一名義で条件を満たす回線は1年間6,028円、名義条件を満たさない回線は8,888円。共有の配布資料ではSoftBankの家族割と併用不可。14か月目以降の継続にはPayPayカード ゴールドの紐づけが必要。母のおうち割 光セットに超！おトク割を重ねない。SIM単体MNPをポイントで受け取る例は35,000pt。',
+  '父子それぞれ、ペイトク2 → auひかりからSoftBank 光＋への新規申込 → 光と携帯の契約名義 → 既存・解約歴 → 申込期限の順に確認する。光セット割・ゴールド割の適用を前提に、同一名義で条件を満たす回線は1年間6,028円、名義条件を満たさない回線は8,888円。共有の配布資料ではSoftBankの家族割と併用不可。申込翌月起算の13か月目以降は、月末に携帯料金をゴールド払いに設定していれば月額1,210円引き（ケース例7,678円）。母のおうち割 光セットに超！おトク割を重ねない。SIM単体MNPをポイントで受け取る35,000ptはORIPULAの店頭施策例。',
   'シンプル3 Mの父は、家族割が付かない主回線のため、対象条件確認後に超！おトク割を提案できる。ゴールド適用時は4,378−770−1,100＝月額2,508円（1年間）。父子それぞれ、おうち割 光セット・家族割引サービスの適用状況を確認してから超！おトク割を案内する。子は家族割と超！おトク割のどちらを適用するかを説明する。',
-  'Air新規の扱いは共有の配布資料と今回指定のSoftBank 光条件で記載範囲が異なるため、今回の見積もりにはおうちスマホ割を算入せず、Airの適用条件は確認事項とする。後日Airから光への自社サービス内変更を理由におうちスマホ割を加算しない。',
-  'ドコモ光からの事業者変更はSoftBank 光の対象申込区分。ただし夫婦はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。Y!mobile回線でおうち割 光セットと超！おトク割は併用不可。対象回線で20,000ptと15,000ptを選ぶ例は回線ごとの条件確認後に35,000pt。でんきセット10,000ptは加算しない。',
-  '本人宅のSoftBank 光1G→10Gは自社内のサービス変更で、本人の携帯も変更なし。おうちスマホ割は対象外。父母それぞれ、おうち割 光セット・家族割引サービスの適用状況を確認してから超！おトク割を案内する。父母のSIM単体乗り換え＋光＋でんきで、両方のポイント条件を満たす場合、今回の施策の例は対象回線ごとに20,000pt＋15,000pt＝35,000pt。でんきセットの10,000ptは加算しない。',
-  'J:COMからの解約新規はSoftBank 光の対象申込区分。ただし携帯はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。おうち割 光セットと超！おトク割の併用は不可。端末購入のケースにSIM単体MNPの20,000ptを足さず、でんきセットのポイントもおうち割のポイントに加算しない。'
+  'Air端末の新規購入契約は対象候補。同一の個人名義、既存・解約歴、申込期限などを確認する。光セット割・ゴールド割適用時は、おうちスマホ割適用で6,028円／月（翌月から12か月間）、未適用で8,888円／月。後日Airから光への自社サービス内変更を理由におうちスマホ割を加算しない。',
+  '事業者変更という区分だけでは、おうちスマホ割の対象可否は決まらない。ただし夫婦はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。Y!mobile回線でおうち割 光セットと超！おトク割は併用不可。ORIPULAの店頭施策例は20,000pt＋15,000pt＝35,000pt。対象回線の当日の条件を確認する。でんきセット10,000ptは加算しない。',
+  '本人宅のSoftBank 光1G→10Gは自社内のサービス変更で、本人の携帯も変更なし。おうちスマホ割は対象外。父母それぞれ、おうち割 光セット・家族割引サービスの適用状況を確認してから超！おトク割を案内する。父母のSIM単体乗り換え＋光＋でんきで、両方のポイント条件を満たす場合、ORIPULAの店頭施策例は20,000pt＋15,000pt＝35,000pt。でんきセットの10,000ptは加算せず、父母それぞれについて当日の店舗施策表で付与可否を確認する。',
+  '解約新規という区分だけでは、おうちスマホ割の対象可否は決まらない。ただし携帯はY!mobile着地なのでSoftBankのおうちスマホ割は対象外。おうち割 光セットと超！おトク割の併用は不可。端末購入のケースにSIM単体MNPの20,000ptを足さず、でんきセットのポイントもおうち割のポイントに加算しない。'
 ];
 
 var QUIZ_PER_CASE = [
@@ -1061,7 +1061,7 @@ QUIZ_PER_CASE[6].push({q:'SoftBank 光の新規派遣工事費は、実質無料
 
 [
   {q:'旧施策の例では、SIM単体乗り換え＋光＋でんきで45,000ptだった。今回の施策でも、でんきセットの10,000ptを足して同じポイント数になる', a:false, exp:CAMPAIGN_RULES.ymPoints},
-  {q:'父子のうち光と携帯の名義が同じ回線は、ペイトク2への乗り換えとauひかりからの解約新規で、おうちスマホ割の対象候補になる', a:true, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'父子のうち光と携帯の名義が同じ回線は、ペイトク2に加入し、auひかりからSoftBank 光＋を新規申込する場合、おうちスマホ割の対象候補になる', a:true, exp:CAMPAIGN_RULES.homeSmartphone},
   {q:'子のシンプル3 Mに、家族割引サービスと超！おトク割を両方適用できる', a:false, exp:CAMPAIGN_RULES.ymValue},
   {q:'後日SoftBank AirからSoftBank 光へ自社サービス内で切り替えれば、それを理由におうちスマホ割を追加できる', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
   {q:'ドコモ光からSoftBank 光へ事業者変更しても、夫婦の携帯がY!mobileならSoftBankのおうちスマホ割は付かない', a:true, exp:CAMPAIGN_RULES.homeSmartphone},
@@ -1070,9 +1070,10 @@ QUIZ_PER_CASE[6].push({q:'SoftBank 光の新規派遣工事費は、実質無料
 ].forEach(function(question, i){ QUIZ_PER_CASE[i].push(question); });
 
 QUIZ_PER_CASE[1].push(
-  {q:'おうちスマホ割は、PayPayカード ゴールドを紐づけなくても14か月目以降に継続する', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
+  {q:'おうちスマホ割は、申込完了翌月を1か月目と数えて、13か月目以降も月末にゴールド払いの設定がなくても継続する', a:false, exp:CAMPAIGN_RULES.homeSmartphone},
   {q:'光と携帯が別名義でも、同居家族であればおうちスマホ割の同一名義条件を満たす', a:false, exp:CAMPAIGN_RULES.homeSmartphone}
 );
+QUIZ_PER_CASE[3].push({q:'Airターミナルを新たに購入してAirを申し込み、他の適用条件も満たす場合、おうちスマホ割を適用できる', a:true, exp:CAMPAIGN_RULES.homeSmartphone});
 QUIZ_PER_CASE[4].push({q:'SIM単体MNPで20,000ptとおうち割15,000ptの双方の条件を満たす場合、でんきセット分を除いた合計は35,000ptの例になる', a:true, exp:CAMPAIGN_RULES.ymPoints});
 var curQuiz = [];
 
@@ -1089,8 +1090,8 @@ function buildSidebar(){
     + '<div class="saku" style="border-left:3px solid var(--sb)"><b style="color:var(--sb)">SoftBank 端末ラインナップ</b><br>iPhone 17 Pro 256GB：1円/月×12（13〜24回目6,050円/月）（MNP/UPG）<br>iPhone 17 256GB：1円×24（MNP/新規）<br>iPhone 17 256GB：410円/月×24（番号移行）<br>iPhone 17e 128GB：1円×24（MNP/UPG/新規）<br>iPhone 16 128GB：1円/月×24（MNP/UPG/新規）<br>iPhone 16e 128GB：1円/月×24（MNP/UPG/新規・特典利用料なし）<br>Galaxy S26 256GB：1円×24（MNP/UPG/新規）<br>Galaxy S26 Ultra 256GB：810円/月×24（MNP/UPG/新規）<br>Pixel 9 128GB：1円/月×12（MNP/UPG）<br>Pixel 10 128GB：1円/月×12（MNP）<br>Pixel 10a 128GB：1円/月×24（MNP/UPG/新規）<br>Pixel 9a 128GB：1円×24（MNP/UPG/新規・特典利用料なし）<br>Xperia 1Ⅷ 256GB：3,793円/月×12（MNP）<br>Xperia 10Ⅷ 128GB：410円/月×24（MNP）</div>'
     + '<div class="saku" style="border-left:3px solid var(--ym)"><b style="color:var(--ym)">Y!mobile SIM単体施策</b><br><b>MNP：20,000pt or ▲22,000円</b>（データ増量OP必須）<br>同一名義の2回線目以降も20,000pt適用可<br>─<br><b>新規 U18（使用者登録）：15,000pt</b><br>1名義につき1適用・2回線目以降は異名義登録必須<br>─<br><b>新規 O19：10,000pt or ▲11,000円</b><br>クレジットカード必須・同日MNP同名義は不可（異名義可）<br>─<br><b>おうち割施策（シンプル3 M/L）：▲16,500円値引き or PayPay15,000pt付与</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内</div>'
     + '<div class="saku" style="border-left:3px solid var(--sb)"><b style="color:var(--sb)">SoftBank SIM単体施策</b><br><b>MNP/UPG（テイガク/ペイトク2）：10,000pt or ▲11,000円</b><br>─<br><b>おうち割施策（ペイトク2/テイガク無制限）：▲16,500円値引き or 15,000pt</b><br>1使用者1還元・端末購入でも適用可・開通6か月以内<br>同日MNP同名義は不可（異名義可）</div>'
-    + '<div class="saku" style="border-left:3px solid var(--sb)"><b>SoftBank おうちスマホ割</b><br>' + esc(CAMPAIGN_RULES.homeSmartphone) + '</div>'
-    + '<div class="saku" style="border-left:3px solid var(--ym)"><b>月額割引の併用条件｜Y!mobile 超！おトク割</b><br>' + esc(CAMPAIGN_RULES.ymValue) + '<br><b>ポイント特典の併用条件｜おうち割・でんきセット</b><br>' + esc(CAMPAIGN_RULES.ymPoints) + '</div>'
+    + '<div class="saku" style="border-left:3px solid var(--sb)"><b>SoftBank おうちスマホ割</b><br>' + esc(CAMPAIGN_RULES.homeSmartphone) + '<br><a href="https://www.softbank.jp/mobile/set/common/pdf/legal/spguide/campaigns/ouchi-sumaho-wari.pdf">公式提供条件書（12月4日更新）</a></div>'
+    + '<div class="saku" style="border-left:3px solid var(--ym)"><b>月額割引の併用条件｜Y!mobile 超！おトク割</b><br>' + esc(CAMPAIGN_RULES.ymValue) + '<br><a href="https://www.ymobile.jp/cp/cho-otokuwari/">Y!mobile公式条件</a><br><b>ポイント特典の併用条件｜おうち割・でんきセット</b><br>' + esc(CAMPAIGN_RULES.ymPoints) + '</div>'
     + '<div class="saku"><b>固定回線施策（共通）</b><br>SoftBank Air：<b>▲60,500円</b><br>SB光 KD20：▲22,000円 / KD30：▲33,000円</div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>SoftBank 光＋ 1ギガ月額（2026年12月改定後）</b><br>マンション基本料金：<b>4,510円</b>＋おうち割指定OP550円＝<b>5,060円</b><br>戸建て基本料金：<b>6,050円</b>＋指定OP550円＝<b>6,600円</b><br>既存の自動更新契約は契約満了月によって改定開始時期が異なります。10ギガはこの基本料金改定の対象外。<br><a href="https://www.softbank.jp/internet/special/information2026/" target="_blank" rel="noopener noreferrer">公式案内・適用時期</a></div>'
     + '<div class="saku" style="border-left:3px solid var(--sb);background:#edf6ff"><b>🛠 SoftBank 光 工事費（2026/6/1申込分〜）</b><br><b>派遣工事あり：47,520円</b>（1,980円×24回）／<b>無派遣工事：5,280円</b>。転用・事業者変更で工事不要なら0円（10ギガ等は別判定）。<br>工事費割引の適用条件を満たすと、基本料金から<b>派遣1,980円×24ヵ月／無派遣1,320円×4ヵ月</b>割引（原則、課金開始7ヵ月目から）。土日・夜間工事割増や途中解約時の残債に注意。<br><a href="https://www.softbank.jp/internet/sbhikari/price/" target="_blank" rel="noopener noreferrer">公式工事費</a>／<a href="https://www.softbank.jp/internet/campaigns/list/sbhikari-koujihi-2026/" target="_blank" rel="noopener noreferrer">工事費割引条件</a></div>'
